@@ -4,7 +4,7 @@
 
 Write a C program to implement a lexical analyzer that identifies tokens in a statement and counts the occurrences of each token type.
 
-## Theory
+# Theory
 
 **What is a Lexical Analyzer?**
 
